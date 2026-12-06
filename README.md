@@ -12,6 +12,23 @@ Ansi.ansi(ForegroundColor.RED)
 
 than remember that red is `31`, you're in the right place. The terminal can keep its secret numerical language; you can keep your afternoon.
 
+> [!IMPORTANT]
+> **Now on PyPI!** You no longer need to clone the repository, sacrifice a weekend, and manually summon the source code. Just install it:
+>
+> ```bash
+> pip install yapping-ansirithm
+> ```
+>
+> Then import it in Python using the module name, minus the `yapping-` prefix:
+>
+> ```python
+> import ansirithm
+> ```
+>
+> Remember: `yapping-ansirithm` is the package name; `ansirithm` is the import name. Two names, one project. Don't overthink it. Python already does enough of that.
+>
+> Happy hacking!
+
 [What it does](#what-it-does) · [Get started](#get-started) · [A quick example](#a-quick-example) · [How it fits together](#how-it-fits-together) · [Reference](#reference) · [Examples](#examples) · [Good to know](#good-to-know) · [Design notes](#design-notes)
 
 ## What it does
