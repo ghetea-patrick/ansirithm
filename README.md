@@ -16,16 +16,16 @@ than remember that red is `31`, you're in the right place. The terminal can keep
 > **Now on PyPI!** You no longer need to clone the repository, sacrifice a weekend, and manually summon the source code. Just install it:
 >
 > ```bash
-> pip install yapping-ansirithm
+> pip install wowland-ansirithm
 > ```
 >
-> Then import it in Python using the module name, minus the `yapping-` prefix:
+> Then import it in Python using the module name, minus the `wowland-` prefix:
 >
 > ```python
 > import ansirithm
 > ```
 >
-> Remember: `yapping-ansirithm` is the package name; `ansirithm` is the import name. Two names, one project. Don't overthink it. Python already does enough of that.
+> Remember: `wowland-ansirithm` is the package name; `ansirithm` is the import name. Two names, one project. Don't overthink it. Python already does enough of that.
 >
 > Happy hacking!
 
