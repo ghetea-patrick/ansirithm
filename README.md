@@ -12,6 +12,9 @@ Ansi.ansi(ForegroundColor.RED)
 
 than remember that red is `31`, you're in the right place. The terminal can keep its secret numerical language; you can keep your afternoon.
 
+> [!TIP]
+> Want to keep up with the latest changes, release notes, news, or updates across my projects? Visit **[wowland.org](https://wowland.org)**, where I list all my projects and keep you up to date with what I'm working on.
+
 > [!IMPORTANT]
 > **Now on PyPI!** You no longer need to clone the repository, sacrifice a weekend, and manually summon the source code. Just install it:
 >
